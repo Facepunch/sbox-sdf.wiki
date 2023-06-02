@@ -1,5 +1,3 @@
-## Getting Started - 2D
-
 Here's the basics for how to get stuff working using `Sandbox.Sdf.Sdf2DWorld`.
 
 https://github.com/Facepunch/sbox-sdf/assets/1110904/b85d065d-14b0-46af-97d3-2fe2d799aa97
